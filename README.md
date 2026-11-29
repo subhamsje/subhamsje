@@ -13,13 +13,13 @@
 <br>
 
 <p align="center">
-  <b>Autonomous Systems & Robotics Engineer · 2x Hackathon Winner · Open Source Builder</b><br>
-  <sub>B.Tech CS (Autonomous Systems, Robotics & AI) @ Dayananda Sagar College of Engineering, Bangalore ('29)</sub>
+  <b>Subham Sagar Jena</b><br>
+  <sub>AI & Fullstack Engineer · Autonomous Systems, Multi-Agent Robotics & Open Source Builder</sub>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/subhamsje"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:subhamsagarjena@gmail.com"><img src="https://img.shields.io/badge/Email-subhamsagarjena%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/subhamsje"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:subhamsagarjena@gmail.com"><img src="https://img.shields.io/badge/Email-subhamsagarjena%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
   <a href="https://x.com/subhamsje"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -27,20 +27,12 @@
 
 ---
 
-```
-~/achievements (2x Hackathon Wins · Aerospace & Robotics)
-├── Smart India Hackathon (SIH '26)    Autodesk Problem SIH26112    National Finalist / Winner · synQ AMR Platform
-├── Smart India Hackathon (SIH '26)    ISRO & INCOIS SIH26176       National Finalist / Winner · ORCA Maritime OS
-└── Cygnus Rocketry & Drone Lab        Avionics Subsystem           Flight Computer PCB & Telemetry Lead
-```
-
 ```yaml
 subhamsje@github ─────────────────────────────────────────────────────────────
-. Focus: .............................. Autonomous Systems, Multi-Agent Robotics & Edge AI
-. Core Stack: ......................... ROS 2 (Jazzy), C++, Python, Nav2 MPPI, PX4, KiCad
-. Edge & Inference: ................... NVIDIA Jetson, TensorRT INT8, CUDA, PyTorch, ONNX
-. Protocols & Standards: .............. VDA 5050 v2.0, micro-XRCE-DDS, MAVLink, MQTT, WebSockets
-. Education: .......................... Dayananda Sagar College of Engineering (2025 – 2029)
+. Focus: .............................. AI, Autonomous Systems, Multi-Agent Robotics & Web
+. Core Stack: ......................... Python, TypeScript, C++, ROS 2, FastAPI, Next.js
+. Edge & Inference: ................... PyTorch, TensorRT INT8, CUDA, ONNX, MediaPipe
+. Systems & Infra: .................... Docker, FreeRTOS, micro-XRCE-DDS, WebSockets, MQTT
 . Location: ........................... Bangalore, India
 ```
 
